@@ -1,0 +1,27 @@
+{
+  "name": "vanilla-rag-ollama-deepseek-weaviate",
+  "version": "1.0.0",
+  "description": "Vanilla RAG pipeline with Ollama (DeepSeek) and Weaviate",
+  "type": "module",
+  "main": "src/ragdemo.js",
+  "scripts": {
+    "start": "node src/ragdemo.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "cross-env INTEGRATION=1 vitest run"
+  },
+  "author": "Saurabh Patil",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@langchain/community": "^0.3.56",
+    "@langchain/core": "^0.3.77",
+    "weaviate-ts-client": "^2.2.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0",
+    "cross-env": "^7.0.3"
+  }
+}
